@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://alpizars2005-oss.github.io/aalfredo-dev/"><strong>Portfolio</strong></a>
+  <a href="https://pizzaroles.dev/"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/alpizars2005-oss?tab=repositories"><strong>Repositories</strong></a>
+  <a href="https://github.com/pizzaroles24?tab=repositories"><strong>Repositories</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/alpizars2005-oss/job-search-mx-assistant"><strong>Current public project</strong></a>
+  <a href="https://github.com/pizzaroles24/job-search-mx-assistant"><strong>Current public project</strong></a>
 </p>
 
 ---
@@ -42,14 +42,14 @@ I keep this list intentionally small. A technology appears here because it is us
 
 | Project | Boundary | What it represents |
 | --- | --- | --- |
-| **[Job Search Assistant](https://github.com/alpizars2005-oss/job-search-mx-assistant)** | **Public · owned** | Bilingual Python desktop/CLI workspace with SQLite, explainable fit analysis, opt-in public ATS discovery, local resume preparation, and tests for Windows/Linux. Candidacy submissions are simulated, not sent automatically. |
-| **[Mochi Mochi](https://github.com/alpizars2005-oss/Mochi-Mochi)** | **Public · owned** | Dependency-light HTML/CSS/JavaScript application for menu, ordering, browser-local sales tracking, and CSV/Excel export. |
-| **[Alpizers](https://github.com/alpizars2005-oss/Media-Manager-Releases)** | **Private source · public releases** | Windows media/download application. Development stays private; releases, integrity guidance, and distribution history are public. |
-| **[Ultimate Macro](https://github.com/UltimateMacro/Ultimate-Macro-New-Era)** | **Community project · contributor** | Contributions to an existing open-source/community project, kept separate from project ownership. [Merged upstream PRs](https://github.com/UltimateMacro/Ultimate-Macro-New-Era/pulls?q=is%3Apr+author%3Aalpizars2005-oss+is%3Amerged) and a [public remote-control extension](https://github.com/alpizars2005-oss/ultimate-macro-remote) provide the evidence trail. |
-| **[UCAMP Projects](https://github.com/alpizars2005-oss/Ucamp-Projects)** | **Public · coursework** | Learning history across Python fundamentals, validation, APIs, files, tests, Git/GitHub, visualization, and Scrum. |
-| **[OpenPGP coursework](https://github.com/alpizars2005-oss/coursera-project1c-evidence)** | **Public · coursework** | File signing, public-key verification, and SHA-256 evidence using a historical Apache archive. Academic work, not an AWS deployment or a production-software recommendation. |
+| **[Job Search Assistant](https://github.com/pizzaroles24/job-search-mx-assistant)** | **Public · owned** | Bilingual Python desktop/CLI workspace with SQLite, explainable fit analysis, opt-in public ATS discovery, local resume preparation, and tests for Windows/Linux. Candidacy submissions are simulated, not sent automatically. |
+| **[Mochi Mochi](https://github.com/pizzaroles24/Mochi-Mochi)** | **Public · owned** | Dependency-light HTML/CSS/JavaScript application for menu, ordering, browser-local sales tracking, and CSV/Excel export. |
+| **[Alpizers](https://github.com/pizzaroles24/Media-Manager-Releases)** | **Private source · public releases** | Windows media/download application. Development stays private; releases, integrity guidance, and distribution history are public. |
+| **[Ultimate Macro](https://github.com/UltimateMacro/Ultimate-Macro-New-Era)** | **Community project · contributor** | Contributions to an existing open-source/community project, kept separate from project ownership. [Merged upstream PRs](https://github.com/UltimateMacro/Ultimate-Macro-New-Era/pulls?q=is%3Apr+author%3Apizzaroles24+is%3Amerged) and a [public remote-control extension](https://github.com/pizzaroles24/ultimate-macro-remote) provide the evidence trail. |
+| **[UCAMP Projects](https://github.com/pizzaroles24/Ucamp-Projects)** | **Public · coursework** | Learning history across Python fundamentals, validation, APIs, files, tests, Git/GitHub, visualization, and Scrum. |
+| **[OpenPGP coursework](https://github.com/pizzaroles24/coursera-project1c-evidence)** | **Public · coursework** | File signing, public-key verification, and SHA-256 evidence using a historical Apache archive. Academic work, not an AWS deployment or a production-software recommendation. |
 
-More context and project evidence live in my **[portfolio](https://alpizars2005-oss.github.io/aalfredo-dev/)**.
+More context and project evidence live in my **[portfolio](https://pizzaroles.dev/)**.
 
 ---
 
@@ -88,9 +88,9 @@ Completed credentials and coursework:
 
 Practice and public evidence:
 
-- **[IT automation practice](https://github.com/alpizars2005-oss/it-cert-automation-practice)**: scripting, Git, service automation, and small lab artifacts.
-- **[UCAMP Projects](https://github.com/alpizars2005-oss/Ucamp-Projects)**: Python, APIs, validation, files, testing, visualization, and Scrum.
-- **[OpenPGP coursework](https://github.com/alpizars2005-oss/coursera-project1c-evidence)**: public signing and verification evidence, with the academic and deployment limits documented.
+- **[IT automation practice](https://github.com/pizzaroles24/it-cert-automation-practice)**: scripting, Git, service automation, and small lab artifacts.
+- **[UCAMP Projects](https://github.com/pizzaroles24/Ucamp-Projects)**: Python, APIs, validation, files, testing, visualization, and Scrum.
+- **[OpenPGP coursework](https://github.com/pizzaroles24/coursera-project1c-evidence)**: public signing and verification evidence, with the academic and deployment limits documented.
 
 Coursework and projects support my learning in QA, data, networking, cybersecurity, and infrastructure. They are kept separate from professional work experience.
 
@@ -98,9 +98,9 @@ Coursework and projects support my learning in QA, data, networking, cybersecuri
 
 ## `LINKS // CONTACT`
 
-- **Portfolio:** [alpizars2005-oss.github.io/aalfredo-dev](https://alpizars2005-oss.github.io/aalfredo-dev/)
-- **GitHub:** [@alpizars2005-oss](https://github.com/alpizars2005-oss)
-- **Public work:** [repositories](https://github.com/alpizars2005-oss?tab=repositories)
+- **Portfolio:** [pizzaroles.dev](https://pizzaroles.dev/)
+- **GitHub:** [@pizzaroles24](https://github.com/pizzaroles24)
+- **Public work:** [repositories](https://github.com/pizzaroles24?tab=repositories)
 
 For current CV and professional/contact links, use the portfolio above so this profile README does not duplicate or expose more personal information than necessary.
 
